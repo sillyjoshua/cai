@@ -1,7 +1,6 @@
 {
   "name": "cai",
-  "version": "1.0.0",
-  "description": "cai — a CLI for talking to any AI provider (officially supported: NavyAI, OpenRouter, b.ai)",
+  "version": "1.0.0",  "description": "cai — a CLI for talking to any AI provider (officially supported: NavyAI, OpenRouter, b.ai)",
   "type": "module",
   "main": "bin/cai.js",
   "bin": {
